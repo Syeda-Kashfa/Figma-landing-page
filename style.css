@@ -1,0 +1,21 @@
+@font-face {
+    font-family: inter;
+    src: url(Fonts/Inter-VariableFont_opsz\,wght.ttf);
+}
+*{
+    font-family: inter;
+}
+.icon{
+    display: flex;
+    align-items: center;
+
+
+}
+.icon img{
+    width: 150px;
+   
+
+}
+.txt{
+    width: 300px;
+}
